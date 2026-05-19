@@ -1,0 +1,321 @@
+Concept,Layer,Seed,Method,Train ACC,Test ACC
+Loop,adaptive_pool,1,CAR,0.8325,0.75
+Loop,adaptive_pool,1,CAV,0.7625,0.71
+Loop,QuantumLayer_n,1,CAR,0.815,0.74
+Loop,QuantumLayer_n,1,CAV,0.7625,0.69
+Loop,QuantumLayer_remain,1,CAR,0.8575,0.83
+Loop,QuantumLayer_remain,1,CAV,0.745,0.7
+Loop,fc,1,CAR,0.8525,0.86
+Loop,fc,1,CAV,0.7325,0.62
+Loop,adaptive_pool,2,CAR,0.865,0.75
+Loop,adaptive_pool,2,CAV,0.77,0.72
+Loop,QuantumLayer_n,2,CAR,0.8475,0.73
+Loop,QuantumLayer_n,2,CAV,0.78,0.72
+Loop,QuantumLayer_remain,2,CAR,0.8525,0.78
+Loop,QuantumLayer_remain,2,CAV,0.785,0.71
+Loop,fc,2,CAR,0.8425,0.75
+Loop,fc,2,CAV,0.7625,0.67
+Loop,adaptive_pool,3,CAR,0.8175,0.84
+Loop,adaptive_pool,3,CAV,0.7275,0.79
+Loop,QuantumLayer_n,3,CAR,0.775,0.78
+Loop,QuantumLayer_n,3,CAV,0.735,0.75
+Loop,QuantumLayer_remain,3,CAR,0.82,0.83
+Loop,QuantumLayer_remain,3,CAV,0.7475,0.78
+Loop,fc,3,CAR,0.8025,0.8
+Loop,fc,3,CAV,0.7375,0.73
+Loop,adaptive_pool,4,CAR,0.845,0.79
+Loop,adaptive_pool,4,CAV,0.79,0.72
+Loop,QuantumLayer_n,4,CAR,0.8225,0.78
+Loop,QuantumLayer_n,4,CAV,0.78,0.72
+Loop,QuantumLayer_remain,4,CAR,0.8675,0.84
+Loop,QuantumLayer_remain,4,CAV,0.785,0.75
+Loop,fc,4,CAR,0.8525,0.82
+Loop,fc,4,CAV,0.775,0.75
+Loop,adaptive_pool,5,CAR,0.8325,0.78
+Loop,adaptive_pool,5,CAV,0.7475,0.69
+Loop,QuantumLayer_n,5,CAR,0.805,0.74
+Loop,QuantumLayer_n,5,CAV,0.7525,0.68
+Loop,QuantumLayer_remain,5,CAR,0.8375,0.78
+Loop,QuantumLayer_remain,5,CAV,0.7725,0.71
+Loop,fc,5,CAR,0.8275,0.76
+Loop,fc,5,CAV,0.755,0.73
+Loop,adaptive_pool,6,CAR,0.8275,0.77
+Loop,adaptive_pool,6,CAV,0.7225,0.72
+Loop,QuantumLayer_n,6,CAR,0.79,0.79
+Loop,QuantumLayer_n,6,CAV,0.7175,0.75
+Loop,QuantumLayer_remain,6,CAR,0.8425,0.77
+Loop,QuantumLayer_remain,6,CAV,0.745,0.77
+Loop,fc,6,CAR,0.845,0.77
+Loop,fc,6,CAV,0.7225,0.72
+Loop,adaptive_pool,7,CAR,0.835,0.79
+Loop,adaptive_pool,7,CAV,0.725,0.7
+Loop,QuantumLayer_n,7,CAR,0.76,0.69
+Loop,QuantumLayer_n,7,CAV,0.7075,0.64
+Loop,QuantumLayer_remain,7,CAR,0.8275,0.79
+Loop,QuantumLayer_remain,7,CAV,0.715,0.71
+Loop,fc,7,CAR,0.83,0.78
+Loop,fc,7,CAV,0.7225,0.64
+Loop,adaptive_pool,8,CAR,0.8275,0.8
+Loop,adaptive_pool,8,CAV,0.7425,0.74
+Loop,QuantumLayer_n,8,CAR,0.7725,0.81
+Loop,QuantumLayer_n,8,CAV,0.735,0.74
+Loop,QuantumLayer_remain,8,CAR,0.835,0.84
+Loop,QuantumLayer_remain,8,CAV,0.725,0.7
+Loop,fc,8,CAR,0.825,0.84
+Loop,fc,8,CAV,0.7275,0.73
+Loop,adaptive_pool,9,CAR,0.8375,0.78
+Loop,adaptive_pool,9,CAV,0.7675,0.76
+Loop,QuantumLayer_n,9,CAR,0.805,0.76
+Loop,QuantumLayer_n,9,CAV,0.745,0.72
+Loop,QuantumLayer_remain,9,CAR,0.8525,0.87
+Loop,QuantumLayer_remain,9,CAV,0.7475,0.78
+Loop,fc,9,CAR,0.825,0.83
+Loop,fc,9,CAV,0.7475,0.74
+Loop,adaptive_pool,10,CAR,0.8075,0.8
+Loop,adaptive_pool,10,CAV,0.72,0.74
+Loop,QuantumLayer_n,10,CAR,0.7775,0.78
+Loop,QuantumLayer_n,10,CAV,0.7325,0.75
+Loop,QuantumLayer_remain,10,CAR,0.82,0.81
+Loop,QuantumLayer_remain,10,CAV,0.72,0.74
+Loop,fc,10,CAR,0.805,0.84
+Loop,fc,10,CAV,0.7125,0.74
+Vertical Line,adaptive_pool,1,CAR,0.885,0.86
+Vertical Line,adaptive_pool,1,CAV,0.7975,0.77
+Vertical Line,QuantumLayer_n,1,CAR,0.8725,0.84
+Vertical Line,QuantumLayer_n,1,CAV,0.805,0.78
+Vertical Line,QuantumLayer_remain,1,CAR,0.875,0.87
+Vertical Line,QuantumLayer_remain,1,CAV,0.8375,0.84
+Vertical Line,fc,1,CAR,0.8675,0.88
+Vertical Line,fc,1,CAV,0.83,0.84
+Vertical Line,adaptive_pool,2,CAR,0.8775,0.87
+Vertical Line,adaptive_pool,2,CAV,0.7925,0.85
+Vertical Line,QuantumLayer_n,2,CAR,0.86,0.87
+Vertical Line,QuantumLayer_n,2,CAV,0.7775,0.83
+Vertical Line,QuantumLayer_remain,2,CAR,0.8625,0.89
+Vertical Line,QuantumLayer_remain,2,CAV,0.81,0.83
+Vertical Line,fc,2,CAR,0.8625,0.9
+Vertical Line,fc,2,CAV,0.8275,0.86
+Vertical Line,adaptive_pool,3,CAR,0.88,0.75
+Vertical Line,adaptive_pool,3,CAV,0.7875,0.77
+Vertical Line,QuantumLayer_n,3,CAR,0.8625,0.77
+Vertical Line,QuantumLayer_n,3,CAV,0.785,0.74
+Vertical Line,QuantumLayer_remain,3,CAR,0.8625,0.79
+Vertical Line,QuantumLayer_remain,3,CAV,0.8325,0.76
+Vertical Line,fc,3,CAR,0.8725,0.79
+Vertical Line,fc,3,CAV,0.84,0.77
+Vertical Line,adaptive_pool,4,CAR,0.885,0.88
+Vertical Line,adaptive_pool,4,CAV,0.8025,0.78
+Vertical Line,QuantumLayer_n,4,CAR,0.8775,0.85
+Vertical Line,QuantumLayer_n,4,CAV,0.82,0.81
+Vertical Line,QuantumLayer_remain,4,CAR,0.88,0.87
+Vertical Line,QuantumLayer_remain,4,CAV,0.8425,0.87
+Vertical Line,fc,4,CAR,0.88,0.86
+Vertical Line,fc,4,CAV,0.8625,0.85
+Vertical Line,adaptive_pool,5,CAR,0.875,0.87
+Vertical Line,adaptive_pool,5,CAV,0.775,0.8
+Vertical Line,QuantumLayer_n,5,CAR,0.875,0.85
+Vertical Line,QuantumLayer_n,5,CAV,0.7875,0.78
+Vertical Line,QuantumLayer_remain,5,CAR,0.875,0.87
+Vertical Line,QuantumLayer_remain,5,CAV,0.815,0.85
+Vertical Line,fc,5,CAR,0.865,0.86
+Vertical Line,fc,5,CAV,0.8475,0.87
+Vertical Line,adaptive_pool,6,CAR,0.8725,0.85
+Vertical Line,adaptive_pool,6,CAV,0.815,0.75
+Vertical Line,QuantumLayer_n,6,CAR,0.8625,0.84
+Vertical Line,QuantumLayer_n,6,CAV,0.7975,0.73
+Vertical Line,QuantumLayer_remain,6,CAR,0.8925,0.85
+Vertical Line,QuantumLayer_remain,6,CAV,0.825,0.8
+Vertical Line,fc,6,CAR,0.8875,0.84
+Vertical Line,fc,6,CAV,0.83,0.83
+Vertical Line,adaptive_pool,7,CAR,0.835,0.81
+Vertical Line,adaptive_pool,7,CAV,0.76,0.75
+Vertical Line,QuantumLayer_n,7,CAR,0.83,0.8
+Vertical Line,QuantumLayer_n,7,CAV,0.77,0.77
+Vertical Line,QuantumLayer_remain,7,CAR,0.8525,0.84
+Vertical Line,QuantumLayer_remain,7,CAV,0.8,0.84
+Vertical Line,fc,7,CAR,0.8475,0.82
+Vertical Line,fc,7,CAV,0.795,0.79
+Vertical Line,adaptive_pool,8,CAR,0.865,0.85
+Vertical Line,adaptive_pool,8,CAV,0.775,0.71
+Vertical Line,QuantumLayer_n,8,CAR,0.8425,0.82
+Vertical Line,QuantumLayer_n,8,CAV,0.7825,0.75
+Vertical Line,QuantumLayer_remain,8,CAR,0.875,0.86
+Vertical Line,QuantumLayer_remain,8,CAV,0.8,0.79
+Vertical Line,fc,8,CAR,0.8675,0.87
+Vertical Line,fc,8,CAV,0.8125,0.77
+Vertical Line,adaptive_pool,9,CAR,0.8525,0.82
+Vertical Line,adaptive_pool,9,CAV,0.7875,0.75
+Vertical Line,QuantumLayer_n,9,CAR,0.835,0.83
+Vertical Line,QuantumLayer_n,9,CAV,0.79,0.73
+Vertical Line,QuantumLayer_remain,9,CAR,0.845,0.87
+Vertical Line,QuantumLayer_remain,9,CAV,0.7925,0.77
+Vertical Line,fc,9,CAR,0.845,0.88
+Vertical Line,fc,9,CAV,0.79,0.87
+Vertical Line,adaptive_pool,10,CAR,0.89,0.87
+Vertical Line,adaptive_pool,10,CAV,0.8175,0.86
+Vertical Line,QuantumLayer_n,10,CAR,0.8675,0.9
+Vertical Line,QuantumLayer_n,10,CAV,0.81,0.87
+Vertical Line,QuantumLayer_remain,10,CAR,0.8725,0.89
+Vertical Line,QuantumLayer_remain,10,CAV,0.8225,0.88
+Vertical Line,fc,10,CAR,0.8725,0.88
+Vertical Line,fc,10,CAV,0.83,0.88
+Horizontal Line,adaptive_pool,1,CAR,0.8775,0.85
+Horizontal Line,adaptive_pool,1,CAV,0.7875,0.71
+Horizontal Line,QuantumLayer_n,1,CAR,0.8475,0.74
+Horizontal Line,QuantumLayer_n,1,CAV,0.8025,0.69
+Horizontal Line,QuantumLayer_remain,1,CAR,0.8725,0.86
+Horizontal Line,QuantumLayer_remain,1,CAV,0.7975,0.79
+Horizontal Line,fc,1,CAR,0.865,0.86
+Horizontal Line,fc,1,CAV,0.82,0.79
+Horizontal Line,adaptive_pool,2,CAR,0.86,0.83
+Horizontal Line,adaptive_pool,2,CAV,0.745,0.68
+Horizontal Line,QuantumLayer_n,2,CAR,0.83,0.83
+Horizontal Line,QuantumLayer_n,2,CAV,0.77,0.72
+Horizontal Line,QuantumLayer_remain,2,CAR,0.8575,0.88
+Horizontal Line,QuantumLayer_remain,2,CAV,0.77,0.81
+Horizontal Line,fc,2,CAR,0.8525,0.86
+Horizontal Line,fc,2,CAV,0.7725,0.82
+Horizontal Line,adaptive_pool,3,CAR,0.85,0.82
+Horizontal Line,adaptive_pool,3,CAV,0.725,0.73
+Horizontal Line,QuantumLayer_n,3,CAR,0.84,0.82
+Horizontal Line,QuantumLayer_n,3,CAV,0.7075,0.72
+Horizontal Line,QuantumLayer_remain,3,CAR,0.87,0.86
+Horizontal Line,QuantumLayer_remain,3,CAV,0.77,0.75
+Horizontal Line,fc,3,CAR,0.8575,0.85
+Horizontal Line,fc,3,CAV,0.735,0.71
+Horizontal Line,adaptive_pool,4,CAR,0.82,0.77
+Horizontal Line,adaptive_pool,4,CAV,0.71,0.71
+Horizontal Line,QuantumLayer_n,4,CAR,0.8,0.8
+Horizontal Line,QuantumLayer_n,4,CAV,0.7125,0.72
+Horizontal Line,QuantumLayer_remain,4,CAR,0.845,0.75
+Horizontal Line,QuantumLayer_remain,4,CAV,0.7325,0.76
+Horizontal Line,fc,4,CAR,0.8375,0.76
+Horizontal Line,fc,4,CAV,0.74,0.74
+Horizontal Line,adaptive_pool,5,CAR,0.84,0.77
+Horizontal Line,adaptive_pool,5,CAV,0.755,0.69
+Horizontal Line,QuantumLayer_n,5,CAR,0.81,0.78
+Horizontal Line,QuantumLayer_n,5,CAV,0.7425,0.74
+Horizontal Line,QuantumLayer_remain,5,CAR,0.8525,0.81
+Horizontal Line,QuantumLayer_remain,5,CAV,0.7825,0.76
+Horizontal Line,fc,5,CAR,0.8325,0.8
+Horizontal Line,fc,5,CAV,0.795,0.78
+Horizontal Line,adaptive_pool,6,CAR,0.8475,0.82
+Horizontal Line,adaptive_pool,6,CAV,0.7475,0.78
+Horizontal Line,QuantumLayer_n,6,CAR,0.8325,0.83
+Horizontal Line,QuantumLayer_n,6,CAV,0.7675,0.83
+Horizontal Line,QuantumLayer_remain,6,CAR,0.84,0.81
+Horizontal Line,QuantumLayer_remain,6,CAV,0.7725,0.81
+Horizontal Line,fc,6,CAR,0.83,0.83
+Horizontal Line,fc,6,CAV,0.7675,0.81
+Horizontal Line,adaptive_pool,7,CAR,0.8325,0.77
+Horizontal Line,adaptive_pool,7,CAV,0.76,0.7
+Horizontal Line,QuantumLayer_n,7,CAR,0.8125,0.7
+Horizontal Line,QuantumLayer_n,7,CAV,0.7275,0.68
+Horizontal Line,QuantumLayer_remain,7,CAR,0.81,0.77
+Horizontal Line,QuantumLayer_remain,7,CAV,0.735,0.67
+Horizontal Line,fc,7,CAR,0.7975,0.78
+Horizontal Line,fc,7,CAV,0.775,0.69
+Horizontal Line,adaptive_pool,8,CAR,0.8325,0.82
+Horizontal Line,adaptive_pool,8,CAV,0.7275,0.75
+Horizontal Line,QuantumLayer_n,8,CAR,0.795,0.77
+Horizontal Line,QuantumLayer_n,8,CAV,0.745,0.74
+Horizontal Line,QuantumLayer_remain,8,CAR,0.8375,0.83
+Horizontal Line,QuantumLayer_remain,8,CAV,0.77,0.81
+Horizontal Line,fc,8,CAR,0.8275,0.82
+Horizontal Line,fc,8,CAV,0.755,0.79
+Horizontal Line,adaptive_pool,9,CAR,0.8625,0.79
+Horizontal Line,adaptive_pool,9,CAV,0.6975,0.69
+Horizontal Line,QuantumLayer_n,9,CAR,0.855,0.77
+Horizontal Line,QuantumLayer_n,9,CAV,0.79,0.72
+Horizontal Line,QuantumLayer_remain,9,CAR,0.87,0.77
+Horizontal Line,QuantumLayer_remain,9,CAV,0.7675,0.79
+Horizontal Line,fc,9,CAR,0.8475,0.77
+Horizontal Line,fc,9,CAV,0.77,0.74
+Horizontal Line,adaptive_pool,10,CAR,0.82,0.74
+Horizontal Line,adaptive_pool,10,CAV,0.74,0.66
+Horizontal Line,QuantumLayer_n,10,CAR,0.81,0.75
+Horizontal Line,QuantumLayer_n,10,CAV,0.69,0.69
+Horizontal Line,QuantumLayer_remain,10,CAR,0.8325,0.81
+Horizontal Line,QuantumLayer_remain,10,CAV,0.7225,0.73
+Horizontal Line,fc,10,CAR,0.825,0.84
+Horizontal Line,fc,10,CAV,0.7475,0.74
+Curvature,adaptive_pool,1,CAR,0.86,0.87
+Curvature,adaptive_pool,1,CAV,0.765,0.79
+Curvature,QuantumLayer_n,1,CAR,0.8475,0.86
+Curvature,QuantumLayer_n,1,CAV,0.775,0.77
+Curvature,QuantumLayer_remain,1,CAR,0.855,0.87
+Curvature,QuantumLayer_remain,1,CAV,0.8075,0.83
+Curvature,fc,1,CAR,0.8475,0.89
+Curvature,fc,1,CAV,0.8075,0.84
+Curvature,adaptive_pool,2,CAR,0.88,0.84
+Curvature,adaptive_pool,2,CAV,0.7675,0.78
+Curvature,QuantumLayer_n,2,CAR,0.86,0.84
+Curvature,QuantumLayer_n,2,CAV,0.7775,0.78
+Curvature,QuantumLayer_remain,2,CAR,0.865,0.86
+Curvature,QuantumLayer_remain,2,CAV,0.82,0.8
+Curvature,fc,2,CAR,0.865,0.86
+Curvature,fc,2,CAV,0.8175,0.78
+Curvature,adaptive_pool,3,CAR,0.8725,0.84
+Curvature,adaptive_pool,3,CAV,0.795,0.84
+Curvature,QuantumLayer_n,3,CAR,0.8575,0.84
+Curvature,QuantumLayer_n,3,CAV,0.7975,0.81
+Curvature,QuantumLayer_remain,3,CAR,0.8975,0.85
+Curvature,QuantumLayer_remain,3,CAV,0.8275,0.82
+Curvature,fc,3,CAR,0.89,0.85
+Curvature,fc,3,CAV,0.8275,0.86
+Curvature,adaptive_pool,4,CAR,0.8825,0.91
+Curvature,adaptive_pool,4,CAV,0.79,0.85
+Curvature,QuantumLayer_n,4,CAR,0.87,0.89
+Curvature,QuantumLayer_n,4,CAV,0.825,0.84
+Curvature,QuantumLayer_remain,4,CAR,0.8625,0.88
+Curvature,QuantumLayer_remain,4,CAV,0.8425,0.9
+Curvature,fc,4,CAR,0.855,0.88
+Curvature,fc,4,CAV,0.8475,0.9
+Curvature,adaptive_pool,5,CAR,0.85,0.88
+Curvature,adaptive_pool,5,CAV,0.7525,0.81
+Curvature,QuantumLayer_n,5,CAR,0.8225,0.85
+Curvature,QuantumLayer_n,5,CAV,0.7675,0.79
+Curvature,QuantumLayer_remain,5,CAR,0.87,0.88
+Curvature,QuantumLayer_remain,5,CAV,0.785,0.84
+Curvature,fc,5,CAR,0.8525,0.89
+Curvature,fc,5,CAV,0.7525,0.79
+Curvature,adaptive_pool,6,CAR,0.875,0.83
+Curvature,adaptive_pool,6,CAV,0.805,0.71
+Curvature,QuantumLayer_n,6,CAR,0.85,0.82
+Curvature,QuantumLayer_n,6,CAV,0.78,0.75
+Curvature,QuantumLayer_remain,6,CAR,0.8925,0.82
+Curvature,QuantumLayer_remain,6,CAV,0.8225,0.83
+Curvature,fc,6,CAR,0.8925,0.85
+Curvature,fc,6,CAV,0.815,0.71
+Curvature,adaptive_pool,7,CAR,0.865,0.8
+Curvature,adaptive_pool,7,CAV,0.7575,0.73
+Curvature,QuantumLayer_n,7,CAR,0.8325,0.8
+Curvature,QuantumLayer_n,7,CAV,0.765,0.75
+Curvature,QuantumLayer_remain,7,CAR,0.8525,0.83
+Curvature,QuantumLayer_remain,7,CAV,0.79,0.77
+Curvature,fc,7,CAR,0.85,0.81
+Curvature,fc,7,CAV,0.785,0.78
+Curvature,adaptive_pool,8,CAR,0.865,0.89
+Curvature,adaptive_pool,8,CAV,0.76,0.84
+Curvature,QuantumLayer_n,8,CAR,0.85,0.89
+Curvature,QuantumLayer_n,8,CAV,0.7675,0.83
+Curvature,QuantumLayer_remain,8,CAR,0.87,0.87
+Curvature,QuantumLayer_remain,8,CAV,0.7975,0.84
+Curvature,fc,8,CAR,0.8575,0.86
+Curvature,fc,8,CAV,0.785,0.85
+Curvature,adaptive_pool,9,CAR,0.8525,0.87
+Curvature,adaptive_pool,9,CAV,0.7625,0.84
+Curvature,QuantumLayer_n,9,CAR,0.8275,0.86
+Curvature,QuantumLayer_n,9,CAV,0.7775,0.82
+Curvature,QuantumLayer_remain,9,CAR,0.8575,0.9
+Curvature,QuantumLayer_remain,9,CAV,0.8,0.83
+Curvature,fc,9,CAR,0.8375,0.9
+Curvature,fc,9,CAV,0.7875,0.86
+Curvature,adaptive_pool,10,CAR,0.86,0.82
+Curvature,adaptive_pool,10,CAV,0.7775,0.78
+Curvature,QuantumLayer_n,10,CAR,0.845,0.84
+Curvature,QuantumLayer_n,10,CAV,0.79,0.77
+Curvature,QuantumLayer_remain,10,CAR,0.85,0.85
+Curvature,QuantumLayer_remain,10,CAV,0.8175,0.83
+Curvature,fc,10,CAR,0.8475,0.86
+Curvature,fc,10,CAV,0.8325,0.85

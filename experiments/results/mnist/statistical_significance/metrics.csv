@@ -1,0 +1,33 @@
+Concept,Layer,Method,p-value
+Loop,adaptive_pool,CAR,0.009900990099009901
+Loop,adaptive_pool,CAV,0.009900990099009901
+Loop,qiskit_n,CAR,0.009900990099009901
+Loop,qiskit_n,CAV,0.009900990099009901
+Loop,qiskit_remain,CAR,0.009900990099009901
+Loop,qiskit_remain,CAV,0.009900990099009901
+Loop,fc,CAR,0.009900990099009901
+Loop,fc,CAV,0.009900990099009901
+Vertical Line,adaptive_pool,CAR,0.009900990099009901
+Vertical Line,adaptive_pool,CAV,0.009900990099009901
+Vertical Line,qiskit_n,CAR,0.009900990099009901
+Vertical Line,qiskit_n,CAV,0.009900990099009901
+Vertical Line,qiskit_remain,CAR,0.009900990099009901
+Vertical Line,qiskit_remain,CAV,0.009900990099009901
+Vertical Line,fc,CAR,0.009900990099009901
+Vertical Line,fc,CAV,0.009900990099009901
+Horizontal Line,adaptive_pool,CAR,0.009900990099009901
+Horizontal Line,adaptive_pool,CAV,0.009900990099009901
+Horizontal Line,qiskit_n,CAR,0.009900990099009901
+Horizontal Line,qiskit_n,CAV,0.009900990099009901
+Horizontal Line,qiskit_remain,CAR,0.009900990099009901
+Horizontal Line,qiskit_remain,CAV,0.009900990099009901
+Horizontal Line,fc,CAR,0.009900990099009901
+Horizontal Line,fc,CAV,0.009900990099009901
+Curvature,adaptive_pool,CAR,0.009900990099009901
+Curvature,adaptive_pool,CAV,0.009900990099009901
+Curvature,qiskit_n,CAR,0.009900990099009901
+Curvature,qiskit_n,CAV,0.009900990099009901
+Curvature,qiskit_remain,CAR,0.009900990099009901
+Curvature,qiskit_remain,CAV,0.009900990099009901
+Curvature,fc,CAR,0.009900990099009901
+Curvature,fc,CAV,0.009900990099009901
