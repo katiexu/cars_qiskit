@@ -5,5 +5,5 @@
 在 Arguments.py 中  self.n  调整第n层的输出  
 
 在 FusionModel_mnist.py 中  
-EstimatorQiskitLayer1 input->表示  第n层量子电路的密度矩阵 作为表示
-EstimatorQiskitLayer2 表示-> output 
+EstimatorQiskitLayer1.forward input->表示  第n层量子电路的密度矩阵 作为表示
+EstimatorQiskitLayer2.forward 表示-> output 
