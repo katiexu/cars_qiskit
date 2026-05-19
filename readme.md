@@ -6,4 +6,4 @@
 
 在 FusionModel_mnist.py 中  
 EstimatorQiskitLayer1 input->表示  第n层量子电路的密度矩阵 作为表示
-EstimatorQiskitLayer1 表示-> output 
+EstimatorQiskitLayer2 表示-> output 
